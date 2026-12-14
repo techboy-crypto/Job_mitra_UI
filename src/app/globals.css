@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+:root {
+  --surface-bg: #ffffff;
+  --surface-muted: #f8fafc;
+  --surface-tint: #eef4ff;
+  --ink-primary: #0f172a;
+  --ink-secondary: #334155;
+  --ink-muted: #475569;
+  --ink-subtle: #64748b;
+  --brand-blue: #2563eb;
+  --brand-blue-dark: #1d4ed8;
+  --brand-emerald: #22c55e;
+  --brand-emerald-dark: #16a34a;
+  --brand-teal: #17d27c;
+  --border-subtle: rgba(148, 163, 184, 0.22);
+}
+
+@theme inline {
+  --color-background: var(--surface-bg);
+  --color-foreground: var(--ink-primary);
+  --color-brand-blue: var(--brand-blue);
+  --color-brand-blue-dark: var(--brand-blue-dark);
+  --color-brand-emerald: var(--brand-emerald);
+  --color-brand-emerald-dark: var(--brand-emerald-dark);
+  --color-brand-teal: var(--brand-teal);
+  --font-sans: var(--font-open-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-montserrat), var(--font-open-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: var(--surface-bg);
+    color: var(--ink-primary);
+    font-family: var(--font-sans);
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-heading);
+    color: var(--ink-primary);
+  }
+}
+
+.bg-hero-gradient {
+  background:
+    radial-gradient(circle at 12% 20%, rgba(37, 99, 235, 0.11) 0%, rgba(37, 99, 235, 0) 45%),
+    linear-gradient(135deg, #f0f9ff 0%, #f0fff4 48%, #ffffff 100%);
+}
+
+.bg-listing-hero {
+  background: linear-gradient(120deg, rgba(226, 242, 255, 0.88) 0%, rgba(221, 252, 231, 0.82) 100%);
+}
+
+.bg-dashboard-gradient {
+  background: linear-gradient(180deg, #f8fafc 0%, #eef4ff 100%);
+}
+
+.bg-subscribe-gradient {
+  background: linear-gradient(135deg, rgba(225, 239, 254, 0.88) 0%, rgba(220, 252, 231, 0.85) 100%);
+}
+
+.bg-employer-hero {
+  background: linear-gradient(120deg, #eef2ff 0%, #f0fdf4 100%);
+}
+
+.shadow-card {
+  box-shadow: 0 20px 45px rgba(15, 23, 42, 0.07);
+}
+
+.shadow-elevated {
+  box-shadow: 0 28px 65px rgba(15, 23, 42, 0.12);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

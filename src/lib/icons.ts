@@ -1,0 +1,63 @@
+import type { LucideIcon } from "lucide-react";
+import {
+  Award,
+  BarChart3,
+  Briefcase,
+  Building2,
+  CalendarCheck,
+  Car,
+  Code2,
+  Factory,
+  GraduationCap,
+  Heart,
+  HeartPulse,
+  IndianRupee,
+  Landmark,
+  Laptop,
+  Megaphone,
+  Monitor,
+  Palette,
+  Server,
+  ShieldCheck,
+  ShoppingBag,
+  Sparkles,
+  TrendingUp,
+  Truck,
+  UserCheck,
+  Users,
+  Zap,
+} from "lucide-react";
+
+const ICON_MAP: Record<string, LucideIcon> = {
+  Award,
+  BarChart3,
+  Briefcase,
+  Building2,
+  CalendarCheck,
+  Car,
+  Code2,
+  Factory,
+  GraduationCap,
+  Heart,
+  HeartPulse,
+  IndianRupee,
+  Landmark,
+  Laptop,
+  Megaphone,
+  Monitor,
+  Palette,
+  Server,
+  ShieldCheck,
+  ShoppingBag,
+  Sparkles,
+  TrendingUp,
+  Truck,
+  UserCheck,
+  Users,
+  Zap,
+};
+
+export function getPortalIcon(iconName?: string): LucideIcon {
+  if (!iconName) return Briefcase;
+  return ICON_MAP[iconName] ?? Briefcase;
+}
